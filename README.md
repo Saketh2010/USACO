@@ -1,1 +1,1 @@
-# USACO
+"Simulates image pixel scaling by duplicating each character in a text-based signal grid K times horizontally and vertically, producing an enlarged version of the original signal while preserving its pattern."
